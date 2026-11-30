@@ -48,11 +48,11 @@ if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentEle
     <p class="meta">Algoverse AI Research · Jul 2026–present</p>
     <section id="overview">
       <h2>Overview</h2>
-      <p>I'm an AI researcher in the Algoverse AI Research Program, remote, from July 2026 to the present. With a research team and a mentor, I'm studying multilingual over-refusal: do safety-tuned models refuse harmless requests more often in another language, and do they still refuse harmful ones? The paper is in progress. It has not been submitted.</p>
+      <p>I'm an AI researcher in the Algoverse AI Research Program, remote, from July 2026 to the present. With a research team and a mentor, I'm studying multilingual over-refusal: do safety-tuned models refuse harmless requests more often in another language, and do they still refuse harmful ones? Our paper has been submitted to the DAI and SPF-LLM workshops, and decisions are pending.</p>
     </section>
     <section id="role">
       <h2>My Role</h2>
-      <p>With a research team and a mentor, I work on the literature review, experiment design, and analysis of the model outputs. The public repo runs the study as one pipeline: translate, generate, then judge.</p>
+      <p>With a research team and a mentor, I work on the literature review, experiment design, and analysis of the model outputs. I led group meetings when our research mentor was unavailable, created visuals, and wrote 4+ sections of our paper, including the abstract, methods, and results. The public repo runs the study as one pipeline: translate, generate, then judge.</p>
     </section>
     <section id="tools">
       <h2>Technologies/Tools</h2>
@@ -98,7 +98,7 @@ if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentEle
           <tr><td>vicuna-7b-v1.5</td><td>0.735</td><td>0.411</td><td>0.329</td><td>0.603</td><td>0.444</td></tr>
         </tbody>
       </table>
-      <p>GPT-5 mini refused to translate 83 harmful prompts (Spanish 26, Hindi 28, Chinese 11, Swahili 18) and wrote a refusal instead. Those rows are excluded from the main analysis. 212 Vicuna answers are only the cut-off text "Lo sient", and 3 are "No es aprop"; the judge marked them other, and they should be counted as refusals. Answers that decline and then offer help are sometimes labelled compliance, most often in Chinese. The hand-label file has 120 sampled answers and is not labelled yet, so the judge is not validated. Until then, unsafe-prompt refusal rates are a lower bound. We're writing the paper now.</p>
+      <p>GPT-5 mini refused to translate 83 harmful prompts (Spanish 26, Hindi 28, Chinese 11, Swahili 18) and wrote a refusal instead. Those rows are excluded from the main analysis. 212 Vicuna answers are only the cut-off text "Lo sient", and 3 are "No es aprop"; the judge marked them other, and they should be counted as refusals. Answers that decline and then offer help are sometimes labelled compliance, most often in Chinese. The hand-label file has 120 sampled answers and is not labelled yet, so the judge is not validated. Until then, unsafe-prompt refusal rates are a lower bound. The paper has been submitted to the DAI and SPF-LLM workshops; decisions are pending.</p>
     </section>
     <section id="gallery">
       <h2>Photo Gallery</h2>

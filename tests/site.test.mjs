@@ -127,7 +127,9 @@ test("experience copy is only on the experience page", () => {
     "AI Researcher",
     "Algoverse AI Research Program (remote)",
     "Independent Math Tutor",
-    "Seasonal Camp Work",
+    "Field Trip Staff &amp; Camp Counselor",
+    "Steve &amp; Kate's Camp",
+    "MaritimeX Fellow",
     "Youth Volunteer &amp; Mentor",
     "RC Puram Government School in Telangana",
     "Podcast Creator &amp; Treasurer",
@@ -145,7 +147,8 @@ test("experience copy is only on the experience page", () => {
     "Podcast Creator &amp; Treasurer",
     "AI Researcher",
     "Independent Math Tutor",
-    "Seasonal Camp Work",
+    "Field Trip Staff &amp; Camp Counselor",
+    "MaritimeX Fellow",
     "Tutor at Home",
   ]);
 });
@@ -212,7 +215,8 @@ test("each project card opens its own page", () => {
   const researchFacts = read("projects/ai-research.html");
   assert.match(researchFacts, /XSTest/);
   assert.match(researchFacts, /preliminary/);
-  assert.match(researchFacts, /has not been submitted/);
+  assert.match(researchFacts, /submitted to the DAI and SPF-LLM workshops/);
+  assert.match(researchFacts, /decisions are pending/);
   assert.match(researchFacts, /https:\/\/github\.com\/haureesh14\/Algoverse-heia/);
   assert.match(researchFacts, /class="stack-chips"/);
   assert.match(researchFacts, /algoverse-over-refusal-by-language\.png/);
